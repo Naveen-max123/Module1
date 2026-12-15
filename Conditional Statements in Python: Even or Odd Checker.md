@@ -21,3 +21,4 @@ else:
 <img width="467" height="373" alt="image" src="https://github.com/user-attachments/assets/88c009bb-4710-4a4f-af1d-1f29ce2ccc6e" />
 
 ## Result
+Thus,the Python program to check whether the given number is even or odd using if...else statements is created successfully.
