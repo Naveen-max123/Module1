@@ -15,4 +15,4 @@ print(char2)
 ## Output
 <img width="951" height="250" alt="image" src="https://github.com/user-attachments/assets/01fcfe20-ccc2-42f6-9ad2-2d374cf18f41" />
 ## Result
-Therefore to write a Python program that prints the characters 'T' and 'a' using character literals is compiled and the output is verified successfully.[text_35.txt](https://github.com/user-attachments/files/36358282/text_35.txt)
+Therefore to write a Python program that prints the characters 'T' and 'a' using character literals is compiled and the output is verified successfully.
